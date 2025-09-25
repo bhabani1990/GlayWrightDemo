@@ -1,0 +1,11 @@
+<suite name="Data Driven Framework" parallel="tests" thread-count="4">
+    <listeners>
+        <listener class-name="com.example.demo.Utility.ExtentListener"/>
+    </listeners>
+    <test name="Bank Manager Login Test">
+        <classes>
+            <class name="com.example.demo.TestCases.PracticeTest"/>
+        </classes>
+    </test>
+
+</suite>
